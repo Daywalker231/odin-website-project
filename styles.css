@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+html, body {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Roboto, sans-serif, Times New Roman;
+    margin: 0;
+}
+
+.hero_section,
+.stocked,
+/* .quote, */
+#signup {
+    display: flex;
+}
+
+.hero_primary {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    
+}
+
+.hero_secondary {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+
+}
+
+.information {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.quote {
+    /* flex-direction: column; */
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+cite {
+    display: flex;
+    justify-content: end;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 1px;
+}
+
+.calltoaction {
+    background-color: #3882f6;
+    
+}
+.logo {
+    /* display: flex; */
+    margin-left: auto;
+    font-size: 24px;
+    color: #f9FAF8;
+    justify-content: start;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* gap: 16px; */
+}
+
+
+.header_container,
+.footer {
+    background-color: #1F2937;
+    padding: 13px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
