@@ -12,15 +12,22 @@ body {
 
 .header {
     display: flex;
-    justify-content: center;
     align-items: center;
+    gap: 48px;
+    align-content: space-between;
+}
+
+.nav1 {
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
 }
 
 .logo {
-    margin-left: auto;
     font-size: 24px;
     color: #f9FAF8;
-    align-items: center;
+   /* margin-right: 38px;
+   margin-left: 0; */
 }
 
 .hero_section,
@@ -38,10 +45,73 @@ body {
 }
 
 .hero_secondary {
+    flex-wrap: wrap;
     font-size: 18px;
     color: #E5E7EB;
 }
 
+.signup {
+    border-radius: 10px;
+    padding: 5px 16px;
+    font-size: 16px;
+}
+
+.main_image {
+    /* display: flex; */
+    padding: 5px;
+    max-width: 300px;
+    margin: auto;
+}
+
+.hero_img {
+    max-width: 300px;
+    max-height: 50;
+}
+.hero_caption {
+    color: white;
+    font: italic smaller;
+    padding: 3px;
+    text-align: center;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stocked {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.randominfo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: thick #3882f6 solid;
+    border-radius: 10px;
+    padding: 8px;
+    max-width: 200px;
+}
+
+img {
+    max-width: 200px;
+    max-height: 200;
+}
+
+figcaption {
+    font-size: x-small;
+    /* background-color: #222; */
+    padding: 3px;
+    text-align: center;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
 button {
     background-color: #3882f6;
     color: white;
@@ -71,14 +141,23 @@ cite {
 }
 
 .calltoaction {
+    display: flex;
     background-color: #3882f6;
     
+}
+.actionbtn {
+    padding:  8px 16px;
+    font-size: 24;
 }
 
 .header_container,
 .footer {
     background-color: #1F2937;
-    padding: 13px;
+    /* padding: 13px; */
+}
+
+.header_container {
+    padding: 48px;
 }
 
 a {
@@ -89,4 +168,10 @@ a {
 .photo-credit {
     color: white;
     font-size: 8px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-content: center;
 }
