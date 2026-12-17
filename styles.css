@@ -10,6 +10,19 @@ body {
     margin: 0;
 }
 
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    margin-left: auto;
+    font-size: 24px;
+    color: #f9FAF8;
+    align-items: center;
+}
+
 .hero_section,
 .stocked,
 /* .quote, */
@@ -61,21 +74,6 @@ cite {
     background-color: #3882f6;
     
 }
-.logo {
-    /* display: flex; */
-    margin-left: auto;
-    font-size: 24px;
-    color: #f9FAF8;
-    justify-content: start;
-}
-
-.header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    /* gap: 16px; */
-}
-
 
 .header_container,
 .footer {
@@ -86,4 +84,9 @@ cite {
 a {
     color: white;
     text-decoration: none;
+}
+
+.photo-credit {
+    color: white;
+    font-size: 8px;
 }
